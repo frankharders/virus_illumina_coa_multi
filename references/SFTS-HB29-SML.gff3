@@ -1,0 +1,19 @@
+##gff-version 3
+#!gff-spec-version 1.21
+#!processor NCBI annotwriter
+NC_018136.1	RefSeq	region	1	6368	.	+	.	ID=NC_018136.1:1..6368;Dbxref=taxon:992212;Name=L;collection-date=18-May-2010;country=China;gbkey=Src;genome=genomic;isolation-source=serum;mol_type=genomic RNA;nat-host=Homo sapiens;old-name=Phlebovirus HB29/China/2010;segment=L;strain=HB29
+NC_018136.1	RefSeq	gene	17	6271	.	+	.	ID=gene-B303_sLgp1;Dbxref=GeneID:13231120;Name=B303_sLgp1;gbkey=Gene;gene_biotype=protein_coding;locus_tag=B303_sLgp1
+NC_018136.1	RefSeq	CDS	17	6271	.	+	0	ID=cds-YP_006504091.1;Parent=gene-B303_sLgp1;Dbxref=GenBank:YP_006504091.1,GeneID:13231120;Name=YP_006504091.1;gbkey=CDS;locus_tag=B303_sLgp1;product=RNA polymerase;protein_id=YP_006504091.1
+NC_018138.1	RefSeq	region	1	3378	.	+	.	ID=NC_018138.1:1..3378;Dbxref=taxon:992212;Name=M;collection-date=20-May-2010;country=China;gbkey=Src;genome=genomic;isolation-source=serum;mol_type=genomic RNA;nat-host=Homo sapiens;old-name=Phlebovirus HB29/China/2010;segment=M;strain=HB29
+NC_018138.1	RefSeq	gene	19	3240	.	+	.	ID=gene-B303_sMgp1;Dbxref=GeneID:13231111;Name=B303_sMgp1;gbkey=Gene;gene_biotype=protein_coding;locus_tag=B303_sMgp1
+NC_018138.1	RefSeq	CDS	19	3240	.	+	0	ID=cds-YP_006504094.1;Parent=gene-B303_sMgp1;Dbxref=GenBank:YP_006504094.1,GeneID:13231111;Name=YP_006504094.1;gbkey=CDS;locus_tag=B303_sMgp1;product=membrane glycoprotein polyprotein;protein_id=YP_006504094.1
+NC_018138.1	RefSeq	signal_peptide_region_of_CDS	19	75	.	+	.	ID=id-YP_006504094.1:1..19;Parent=cds-YP_006504094.1;gbkey=Prot
+NC_018138.1	RefSeq	mature_protein_region_of_CDS	76	1623	.	+	.	ID=id-YP_006504094.1:20..535;Parent=cds-YP_006504094.1;gbkey=Prot;product=Gn protein;protein_id=YP_006519138.1
+NC_018138.1	RefSeq	signal_peptide_region_of_CDS	1624	1704	.	+	.	ID=id-YP_006504094.1:536..562;Parent=cds-YP_006504094.1;gbkey=Prot
+NC_018138.1	RefSeq	mature_protein_region_of_CDS	1705	3237	.	+	.	ID=id-YP_006504094.1:563..1073;Parent=cds-YP_006504094.1;gbkey=Prot;product=Gc glycoprotein;protein_id=YP_006519139.1
+NC_018137.1	RefSeq	region	1	1744	.	+	.	ID=NC_018137.1:1..1744;Dbxref=taxon:992212;Name=S;collection-date=20-May-2010;country=China;gbkey=Src;genome=genomic;isolation-source=serum;mol_type=genomic RNA;nat-host=Homo sapiens;old-name=Phlebovirus HB29/China/2010;segment=S;strain=HB29
+NC_018137.1	RefSeq	gene	43	780	.	+	.	ID=gene-B303_sSgp1;Dbxref=GeneID:13231122;Name=B303_sSgp1;gbkey=Gene;gene_biotype=protein_coding;locus_tag=B303_sSgp1
+NC_018137.1	RefSeq	CDS	43	780	.	+	0	ID=cds-YP_006504092.1;Parent=gene-B303_sSgp1;Dbxref=GenBank:YP_006504092.1,GeneID:13231122;Name=YP_006504092.1;gbkey=CDS;locus_tag=B303_sSgp1;product=nucleocapsid protein;protein_id=YP_006504092.1
+NC_018137.1	RefSeq	gene	835	1716	.	-	.	ID=gene-B303_sSgp2;Dbxref=GeneID:13231113;Name=B303_sSgp2;gbkey=Gene;gene_biotype=protein_coding;locus_tag=B303_sSgp2
+NC_018137.1	RefSeq	CDS	835	1716	.	-	0	ID=cds-YP_006504093.1;Parent=gene-B303_sSgp2;Dbxref=GenBank:YP_006504093.1,GeneID:13231113;Name=YP_006504093.1;gbkey=CDS;locus_tag=B303_sSgp2;product=nonstructural protein;protein_id=YP_006504093.1
+
